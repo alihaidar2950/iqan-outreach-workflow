@@ -40,3 +40,17 @@ The full workflow, with what worked and what didn't: `workflows/outreach_router.
 
 Folder paths in the docs refer to our own workspace layout. Adjust them to yours.
 
+
+## Bonus: viral video finder (`skills/reel-viral-finder/`)
+
+Finds the short videos in a niche that beat their own creator's usual views (outliers), so you can
+study why they worked. TikTok and YouTube Shorts by handle, free through yt-dlp; Instagram from reel
+links (likes and comments, as views aren't public). No keys needed.
+
+```bash
+pip install -U yt-dlp
+python skills/reel-viral-finder/scripts/find_outliers.py --tiktok @handle1 @handle2 --youtube @handle3 --limit 30 --min-ratio 2
+```
+
+`SKILL.md` is the Claude Code skill: drop the folder into `~/.claude/skills/` and ask Claude
+"what's going viral in my niche?". It explains why the top ones worked and writes your own take.
