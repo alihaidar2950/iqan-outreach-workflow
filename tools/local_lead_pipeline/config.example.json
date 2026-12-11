@@ -1,0 +1,50 @@
+{
+  "business": {
+    "agency_name": "Iqan",
+    "founder_name": "Ali",
+    "contact_email": "hello@iqan.io",
+    "website": "https://www.iqan.io/",
+    "location": "Ottawa, Ontario",
+    "primary_offer": "free website + Google presence audit",
+    "booking_url": ""
+  },
+  "campaign": {
+    "name": "Ottawa restaurant and cafe audit MVP",
+    "geography": "Ottawa and Gatineau",
+    "niches": [
+      "restaurant",
+      "cafe",
+      "coffee",
+      "dessert",
+      "dessert shop",
+      "bakery",
+      "shawarma",
+      "halal food"
+    ],
+    "search_queries": [
+      "best dessert shops Ottawa",
+      "best cafes Ottawa",
+      "shawarma Ottawa reviews",
+      "bakery Gatineau menu",
+      "\"Ottawa\" \"dessert\" \"menu\" \"order online\"",
+      "\"Ottawa\" \"cafe\" \"menu\" \"order online\"",
+      "\"Ottawa\" \"shawarma\" \"menu\" \"order online\"",
+      "\"Ottawa\" \"halal\" \"menu\" \"order online\"",
+      "\"Gatineau\" \"bakery\" \"menu\" \"order online\"",
+      "\"Kanata\" \"cafe\" \"menu\"",
+      "\"Barrhaven\" \"shawarma\" \"menu\"",
+      "\"Orleans\" \"bakery\" \"menu\""
+    ],
+    "max_leads": 25
+  },
+  "audit": {
+    "minimum_priority_for_outreach": "medium",
+    "create_outreach_for_priorities": [
+      "high",
+      "medium"
+    ],
+    "opt_out_line": "If this is not useful, reply \"no thanks\" and I will not follow up.",
+    "verify_canonical_domains": true,
+    "canonical_domain_tlds": [".ca", ".com"]
+  }
+}

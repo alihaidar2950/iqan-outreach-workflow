@@ -1,0 +1,52 @@
+{
+  "business": {
+    "agency_name": "Iqan",
+    "founder_name": "Ali",
+    "contact_email": "hello@iqan.io",
+    "website": "https://www.iqan.io/",
+    "location": "Ottawa, Ontario",
+    "primary_offer": "free website + Google presence audit",
+    "booking_url": ""
+  },
+  "campaign": {
+    "name": "Ottawa aggregator hunt - businesses living on third-party platforms",
+    "geography": "Ottawa and Gatineau",
+    "niches": [
+      "restaurant",
+      "cafe",
+      "coffee",
+      "dessert",
+      "dessert shop",
+      "bakery",
+      "shawarma",
+      "halal food"
+    ],
+    "search_queries": [
+      "site:ubereats.com Ottawa shawarma",
+      "site:ubereats.com Ottawa dessert",
+      "site:ubereats.com Ottawa bakery",
+      "site:skipthedishes.com Ottawa shawarma",
+      "site:skipthedishes.com Ottawa dessert",
+      "site:skipthedishes.com Ottawa cafe",
+      "site:doordash.com Ottawa shawarma",
+      "site:doordash.com Ottawa bakery",
+      "site:menuottawa.com shawarma",
+      "site:menuottawa.com dessert",
+      "site:menuottawa.com bakery",
+      "site:menugatineau.com bakery",
+      "site:menugatineau.com patisserie",
+      "site:order.online Ottawa restaurant"
+    ],
+    "max_leads": 30
+  },
+  "audit": {
+    "minimum_priority_for_outreach": "medium",
+    "create_outreach_for_priorities": [
+      "high",
+      "medium"
+    ],
+    "opt_out_line": "If this is not useful, reply \"no thanks\" and I will not follow up.",
+    "verify_canonical_domains": true,
+    "canonical_domain_tlds": [".ca", ".com"]
+  }
+}
